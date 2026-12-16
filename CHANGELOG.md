@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.16](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.15...v1.0.16) (2026-12-16)
+
+### Dependencies update
+
+* release with GitHub App instead of PAT GH_PUBLIC_RELEASES_TOKEN ([a8b6d73](https://github.com/agilecustoms/terraform-aws-ci-builder/commit/a8b6d7318ac76cf7fd52ef12424c05a6acbabf4a))
+
+### Documentation
+
+* AGENTS.md says how changes reach users, placeholders rule moved to code-standards [skip ci] ([e01cfd0](https://github.com/agilecustoms/terraform-aws-ci-builder/commit/e01cfd0be42b2e7bc5b23fdac4b90065940fc01a))
+* AGENTS.md sections in rule 003 order [skip ci] ([b2535f2](https://github.com/agilecustoms/terraform-aws-ci-builder/commit/b2535f21d767446080e9790099bea63c407e7d48))
+
+
 ## [1.0.15](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.14...v1.0.15) (2026-11-27)
 
 ### Documentation
