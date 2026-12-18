@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.17](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.16...v1.0.17) (2026-12-18)
+
+### Build System
+
+* .release.yml replaces .releaserc.json, release@beta ([520d46b](https://github.com/agilecustoms/terraform-aws-ci-builder/commit/520d46bd5e127d94c84f0d1eede82ebbafd112c1))
+
+
 ## [1.0.16](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.15...v1.0.16) (2026-12-16)
 
 ### Dependencies update
