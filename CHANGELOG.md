@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.22](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.21...v1.0.22) (2026-12-26)
+
+### Miscellaneous
+
+* release@v7 instead of the beta channel ([6ea80b7](https://github.com/agilecustoms/terraform-aws-ci-builder/commit/6ea80b7a66f7d21a19c39ce0beae1edccc79ddb6))
+
+
 ## [1.0.21](https://github.com/agilecustoms/terraform-aws-ci-builder/compare/v1.0.20...v1.0.21) (2026-12-21)
 
 ### Build System
